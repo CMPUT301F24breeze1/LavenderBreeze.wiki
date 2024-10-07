@@ -1,12 +1,5 @@
 # Documentation of our progress
 
-## Format:
-
-| Date (MM/DD/YYYY) | Name | What your worked on | 
-| --- | --- | --- |
-
-We will just keep adding to this till we finish. This makes it easier to hold our meetings and track our progress.
-
 # Project Part 2
 
 | Date (MM/DD/YYYY) | Name | What your worked on | 
