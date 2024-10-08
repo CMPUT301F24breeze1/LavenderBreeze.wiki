@@ -6,38 +6,40 @@
 | --- | --- |
 | Allow the entrant to join/unjoin the waiting List| signUpAcitvity |
 | Send a notification to entrant if chosen/not chosen from waiting list | notificationActivity | 
-| Allow entrants to be chosen from waiting list if a selected entrant declined the invitation | invitationListActivity |
 | Allow entrants to accept/decline invitation to register if entrant is in invitation list | QRCodeActivity |
 | Allow entrants to sign up for event through QR Code | eventActivityView |
 | Allow organizers to create a new event | waitingListAdapter  |
-| Allow admin to remove events | |
+| Allow admin to remove events |  |
 | Allow admin to browse events |  |
 
 ## eventActivityView
 
-| Responisbilities | Collaborators
+| Responsibilities | Collaborators
 | --- | --- |
 | Allow entrants to view event details | eventActivity |
 | Allow entrant to view event poster | QRCodeActivity |
 | Allow entrants to view event details in app through QR Code | waitingListAdapter  |
 | Allow organizers to view list of entrants who joined |  |
+| Allow organizers to view a map of entrants locations |  |
 
 ## waitingListAdapter
 
 | Responsibilities | Collaborators |
 | --- | --- |
-|  | eventActivity |
-| Parse location of entrants from profileActivity | profileActivity |
-| Allow organizers to view a map of entrants locations | notificationActivity |
-| Allow organizer to optionally limit number of entrants |  |
+| Add/remove entrants from waiting list and update database | eventActivity |
+| Parse location of entrants from their profile information | profileActivity |
+| Allow organizer to optionally limit number of entrants | waitingListDB |
 
-## signUpActivity
-
+## invitationListActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allow the entrant to enter personal information | entrantProfileDB |
-| Store entrant’s personal information | profileInformationView |
-| Allow entrant to edit profile picture | profilePictureActivity |
+| Allow entrants to be chosen from waiting list if a selected entrant declined the invitation | waitingListAdapter |
+| Allow organizers to sample a specified number of attendees | eventActivity |
+| Allow organizers to draw a replacement applicant from waitingLIst if a selected applicant cancels | |
+| Allow organizers to view all chosen entrants | invitationlistView |
+| Allow organizers to see final list of entrants who enrolled for event |  |
+| Allow organizers to cancel entrants that declined |  |
+
 
 ## notificationActivity
 
@@ -60,28 +62,28 @@
 ## posterActivityView
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allow organizers to upload an event poster | eventActivity |
-| Allow organizers to update an event poster |  |
-| Allow admin to remove posters |  |
-| Allow admin to browse posters |  |
+| Allow organizers to upload/update an event poster | eventActivity |
+| Allow admin to browse/remove posters |  |
 
-## invitationListActivity
-| Responsibilities | Collaborators |
-| --- | --- |
-| Allow organizers to sample a specified number of attendees | eventActivity |
-| Allow organizers to draw a replacement applicate from waitingLIst if a selected applicant cancels | waitingListView |
-| Allow organizers to view all chosen entrants | invitationlistView |
-| Allow organizers to see final list of entrants who enrolled for event |  |
-| Allow organizers to cancel entrants that declined |  |
 
 # User Profile
 
+## signUpActivity
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allow the entrant to enter personal information | entrantProfileDB |
+| Store entrant’s personal information | profileInformationView |
+| Allow entrant to add profile picture | profilePictureActivity |
+
 ## profileView
+
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allow the entrant to view their profile | |
 
 ## profileInformationActivity
+
 | Responsibilities | Collaborators |
 | --- | --- |
 | Allow the entrant to update their personal information |  |
