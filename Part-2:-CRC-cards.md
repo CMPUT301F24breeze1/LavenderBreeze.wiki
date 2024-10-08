@@ -4,23 +4,29 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allow the entrant to join/unjoin the waitingList through signUpActivity | signUpAcitvity |
-| Allow the entrant to view their profile | profileInformationVIew | 
-| Send a notification to entrant if chosen/not chosen from waitingList | notificationActivity | 
-| Allow entrants to be chosen from waitingList if a selected entrant declined the invitation | invitationActivity |
-| Allow entrants to accept/decline invitation to register if entrant is in invitationList | QRCodeView |
-| Allow entrants to view event details in app through QR Code | waitingListActivityView |
-| Allow entrants to sign up for event through QR Code | posterActivityView |
-| Allow organizers to create a new event | invitationListActivity |
-| Allow entrants to view event poster |   |
-| Allow admin to remove events |  |
+| Allow the entrant to join/unjoin the waiting List| signUpAcitvity |
+| Send a notification to entrant if chosen/not chosen from waiting list | notificationActivity | 
+| Allow entrants to be chosen from waiting list if a selected entrant declined the invitation | invitationListActivity |
+| Allow entrants to accept/decline invitation to register if entrant is in invitation list | QRCodeActivity |
+| Allow entrants to sign up for event through QR Code | eventActivityView |
+| Allow organizers to create a new event | waitingListAdapter  |
+| Allow admin to remove events | |
 | Allow admin to browse events |  |
 
-## waitingListView
+## eventActivityView
+
+| Responisbilities | Collaborators
+| --- | --- |
+| Allow entrants to view event details | eventActivity |
+| Allow entrant to view event poster | QRCodeActivity |
+| Allow entrants to view event details in app through QR Code | waitingListAdapter  |
+| Allow organizers to view list of entrants who joined |  |
+
+## waitingListAdapter
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allow organizers to view list of entrants who joined | eventActivity |
+|  | eventActivity |
 | Parse location of entrants from profileActivity | profileActivity |
 | Allow organizers to view a map of entrants locations | notificationActivity |
 | Allow organizer to optionally limit number of entrants |  |
@@ -69,6 +75,11 @@
 | Allow organizers to cancel entrants that declined |  |
 
 # User Profile
+
+## profileView
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allow the entrant to view their profile | |
 
 ## profileInformationActivity
 | Responsibilities | Collaborators |
