@@ -100,9 +100,4 @@
 | Allow admin to remove profile pictures |  |
 | Allow admin to browse profile pitcures |  |
 
-# Update Ideas
-- Add facilities (allow admin to remove facilities that violate app policy
-- Allow entrants to be identified by their devices (quick log in)
-- Split up event activity to controller, view, model
-- Organize cards into defining sections
 
