@@ -1,0 +1,1 @@
+[Flowchart Here](https://www.figma.com/design/SxTrjLAkZtH5ysLEkw8TEx/Admin-View?node-id=36-307&t=SchSAy25du6haVYz-1)
