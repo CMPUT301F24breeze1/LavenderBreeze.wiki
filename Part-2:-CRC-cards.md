@@ -12,7 +12,7 @@
 | Allow organizer to optionally limit number of entrants |  |
 
 
-#facilityActivity
+## facilityActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
