@@ -1,3 +1,16 @@
-Story Board Use Case Flow (Organizer's page)
+Story Board Use Case Flow 
 
-![Organizer's page](https://github.com/user-attachments/assets/28be1657-ed7a-4f7e-aa73-a651340a6427)
+Admin View
+
+![Admin View](https://github.com/user-attachments/assets/efe979fa-56bf-4a85-b335-1bd935ad35a2)
+
+
+Entrant View
+
+![Entrant View](https://github.com/user-attachments/assets/dea5b426-3a81-4d1d-b05f-d4f5644d8b4f)
+
+
+Organizer View
+
+![Organizer's page](https://github.com/user-attachments/assets/a47c5aa2-2cd7-4868-a7ad-75fc08aa32c2)
+
