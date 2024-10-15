@@ -14,3 +14,8 @@ Organizer View
 
 ![Organizer's page](https://github.com/user-attachments/assets/a47c5aa2-2cd7-4868-a7ad-75fc08aa32c2)
 
+Facility Creation View
+
+![Facility Creation View](https://github.com/user-attachments/assets/dd567ad7-768b-4481-959e-23e11eb02d56)
+
+
