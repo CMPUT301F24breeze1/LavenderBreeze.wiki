@@ -6,9 +6,9 @@ Team:
 
 | CCID | Members |
 | --- | --- |
-| Cyrus1 | Name |
-| pzh | Name |
-| kdcarlso | Name | 
-| louellet | Name |
-| tmd | Name | 
+| Cyrus1 | Cyrus Garg |
+| pzh | Peter Huang |
+| kdcarlso | Kenny Carlson | 
+| louellet | Lucas Oullete |
+| tmd | Teresa Duong | 
 | shammir | Shammir Jose
