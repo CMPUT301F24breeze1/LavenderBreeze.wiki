@@ -16,10 +16,7 @@ Entrant View
 
 Organizer View
 
-![Organizer's page](https://github.com/user-attachments/assets/a47c5aa2-2cd7-4868-a7ad-75fc08aa32c2)
+![Organizer's page (1)](https://github.com/user-attachments/assets/95c06d80-ef69-47f4-a5b6-72b72ab02a72)
 
-Facility Creation View
-
-![Facility Creation View](https://github.com/user-attachments/assets/dd567ad7-768b-4481-959e-23e11eb02d56)
 
 
