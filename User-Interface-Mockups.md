@@ -1,3 +1,7 @@
+UI Mockups
+
+![Organizer's page](https://github.com/user-attachments/assets/c3aa6b03-a5d0-439e-834a-fe068cff64a1)
+
 Story Board Use Case Flow 
 
 Admin View
