@@ -1,3 +1,4 @@
+
 ## eventActivity
 
 | Responsibilities | Collaborators |
