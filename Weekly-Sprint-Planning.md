@@ -2,10 +2,13 @@
 Kenny:
 - Admin navigation
 - view list of users, events, facilities
+- Facility, User, Event deletion (Weekend)
+
 
 Shammir:
 - Limit number of entrants in waitlist
-- UI for event creation and facility creation
+- Edit event details
+- Replace event poster
 
 Cyrus:
 
@@ -15,8 +18,9 @@ Cyrus:
 
 Lucas
 - users chosen from waitlist when someone declines
-- UI testing for QR code scanning
-- qr scan bug fix
+- QR scan bug fix
+- warned joining event with geolocation
+
 
 Peter
 - 
@@ -30,14 +34,14 @@ Teresa
 
 Kenny:
 
-- Facility, User, Event deletion
 - UI for View event page (organizer)
+- Admin UI and UI testing
+- UML for my pages
 
 Shammir
 
+- UI for event creation and facility creation
 - More UI (specification TBD)
-- Edit event details
-- Replace event poster
 
 Cyrus
 
@@ -46,9 +50,8 @@ Cyrus
 
 Lucas:
 
-- UI testing
+- UI testing for QR code scanning
 - UML for pages created by Lucas
-- warned joining event with geolocation
 
 Peter
 
