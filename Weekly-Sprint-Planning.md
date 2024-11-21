@@ -47,7 +47,7 @@ Cyrus
 Lucas:
 
 - UI testing
-- UML for pages
+- UML for pages created by Lucas
 - warned joining event with geolocation
 
 Peter
