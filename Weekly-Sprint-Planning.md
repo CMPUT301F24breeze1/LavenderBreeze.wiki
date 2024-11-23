@@ -27,8 +27,8 @@ Peter
 - 
 
 Teresa
-- 
-- 
+- remove images as admin
+- remove QR code as admin
 
 # Week 2
 
@@ -60,5 +60,4 @@ Peter
 
 Teresa:
 
-- 
--
+- UML for my pages
