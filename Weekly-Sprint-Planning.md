@@ -27,7 +27,8 @@ Peter
 - 
 
 Teresa
-- remove images as admin
+- view image details such as upload date and associated event or user
+- remove images (profile picture and event poster) as admin
 - remove QR code as admin
 
 # Week 2
