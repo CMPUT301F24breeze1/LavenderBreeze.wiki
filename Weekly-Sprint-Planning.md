@@ -41,7 +41,8 @@ Kenny:
 
 Shammir
 
-- UI for event creation and facility creation
+- UI for event creation/editing and facility creation
+- Unit testing and UI testing 
 - More UI (specification TBD)
 
 Cyrus
