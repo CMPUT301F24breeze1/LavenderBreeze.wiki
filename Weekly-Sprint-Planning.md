@@ -23,8 +23,8 @@ Lucas
 
 
 Peter
-- 
-- 
+- Notifications
+- waiting list
 
 Teresa
 - view image details such as upload date and associated event or user
@@ -57,8 +57,9 @@ Lucas:
 
 Peter
 
-- 
-- 
+- Notifications
+- Permission handling 
+- Geolocation
 
 Teresa:
 
