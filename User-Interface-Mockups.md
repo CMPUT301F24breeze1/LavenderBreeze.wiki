@@ -1,6 +1,6 @@
 UI Mockups
 
-![Organizer's page](https://github.com/user-attachments/assets/c3aa6b03-a5d0-439e-834a-fe068cff64a1)
+![Organizer's page (1)](https://github.com/user-attachments/assets/1be666ac-3f21-49d9-80ec-fb12547a79ce)
 
 Story Board Use Case Flow 
 
