@@ -6,7 +6,7 @@ Story Board Use Case Flow
 
 Admin View
 
-![Admin View](https://github.com/user-attachments/assets/90864934-2b85-48fd-950c-057f5d23124f)
+![Admin View (1)](https://github.com/user-attachments/assets/8e9d1c6c-18be-4425-be3e-2209f9af7642)
 
 Entrant View
 
