@@ -31,6 +31,8 @@ Teresa
 - remove images (profile picture and event poster) as admin
 - remove QR code as admin
 
+
+# Week 1 Sprint Review
 ALL TASK COMPLETED 
 
 # Week 2
@@ -67,4 +69,5 @@ Teresa:
 
 - UML for my pages
 
+# Week 2 Sprint Review
 ALL TASK COMPLETED
