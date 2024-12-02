@@ -1,6 +1,6 @@
 UI Mockups
 
-![Organizer's page (3)](https://github.com/user-attachments/assets/1f2bba2d-c75c-4ca7-8df8-cde496d86947)
+![Organizer's page (4)](https://github.com/user-attachments/assets/8d22e333-396e-4858-96c4-130f149400bb)
 
 Story Board Use Case Flow 
 
@@ -14,6 +14,6 @@ Entrant View
 
 Organizer View
 
-![Organizer's page (2)](https://github.com/user-attachments/assets/62e5e4a2-05d2-4d78-90e4-563fad6c3c58)
+![Organizer's page (5)](https://github.com/user-attachments/assets/0ef836f6-5f22-4d07-a9a2-71addbdba9f1)
 
 
