@@ -1,7 +1,6 @@
 UI Mockups
 
-<img width="3150" alt="Organizer's page@2x" src="https://github.com/user-attachments/assets/8b941fe0-5df5-4d81-869b-780cc01a5391">
-
+![Organizer's page (3)](https://github.com/user-attachments/assets/1f2bba2d-c75c-4ca7-8df8-cde496d86947)
 
 Story Board Use Case Flow 
 
