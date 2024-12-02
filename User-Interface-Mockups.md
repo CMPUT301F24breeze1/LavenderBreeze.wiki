@@ -15,7 +15,6 @@ Entrant View
 
 Organizer View
 
-![Organizer's page (1)](https://github.com/user-attachments/assets/95c06d80-ef69-47f4-a5b6-72b72ab02a72)
-
+![Organizer's page (2)](https://github.com/user-attachments/assets/62e5e4a2-05d2-4d78-90e4-563fad6c3c58)
 
 
