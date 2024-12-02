@@ -11,8 +11,7 @@ Admin View
 
 Entrant View
 
-![Entrant View](https://github.com/user-attachments/assets/55543faf-3550-47a9-b727-d1571271b61f)
-
+![Entrant View](https://github.com/user-attachments/assets/94acdb6c-7944-4ecc-b453-06239d4468f7)
 
 Organizer View
 
