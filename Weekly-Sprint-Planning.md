@@ -31,6 +31,8 @@ Teresa
 - remove images (profile picture and event poster) as admin
 - remove QR code as admin
 
+ALL TASK COMPLETED 
+
 # Week 2
 
 Kenny:
@@ -64,3 +66,5 @@ Peter
 Teresa:
 
 - UML for my pages
+
+ALL TASK COMPLETED
